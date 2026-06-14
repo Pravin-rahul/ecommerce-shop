@@ -1,0 +1,66 @@
+.product-detail-page { padding: 32px 0 60px; }
+
+.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--gray-600); margin-bottom: 28px; flex-wrap: wrap; }
+.breadcrumb a { color: var(--accent); }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-bottom: 60px; }
+
+.detail-image-wrap { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 1; background: var(--gray-100); box-shadow: var(--shadow-md); }
+.detail-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.detail-badge { position: absolute; top: 16px; left: 16px; background: var(--accent); color: white; font-size: 0.78rem; font-weight: 700; padding: 5px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.detail-info { display: flex; flex-direction: column; gap: 16px; }
+.detail-category { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); font-weight: 700; }
+.detail-info h1 { font-family: 'Playfair Display', serif; font-size: 2rem; line-height: 1.2; }
+
+.detail-rating { display: flex; align-items: center; gap: 10px; }
+.detail-rating .stars { display: flex; gap: 2px; }
+.star { color: var(--gray-200); font-size: 1.1rem; }
+.star.filled { color: #f59e0b; }
+.detail-rating span { font-size: 0.88rem; color: var(--gray-600); }
+
+.detail-price { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.big-price { font-size: 2rem; font-weight: 700; color: var(--primary); }
+.orig-price { font-size: 1rem; color: var(--gray-400); text-decoration: line-through; }
+.save-badge { background: #dcfce7; color: #16a34a; font-size: 0.8rem; font-weight: 700; padding: 3px 12px; border-radius: 20px; }
+
+.detail-description { color: var(--gray-600); line-height: 1.7; font-size: 0.95rem; }
+
+.stock-status { font-size: 0.88rem; font-weight: 600; }
+.in-stock { color: var(--success); }
+.out-of-stock { color: var(--accent); }
+
+.quantity-row { display: flex; align-items: center; gap: 14px; }
+.quantity-row label { font-weight: 600; font-size: 0.9rem; }
+.qty-control { display: flex; align-items: center; border: 1px solid var(--gray-200); border-radius: var(--radius-sm); overflow: hidden; }
+.qty-control button { width: 36px; height: 36px; background: var(--gray-100); font-size: 1.1rem; font-weight: 700; transition: background var(--transition); }
+.qty-control button:hover { background: var(--gray-200); }
+.qty-control span { width: 44px; text-align: center; font-weight: 600; }
+
+.detail-actions { display: flex; gap: 12px; }
+.btn-add-cart { flex: 1; background: var(--primary); color: white; padding: 14px 24px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.95rem; transition: background var(--transition); }
+.btn-add-cart:hover:not(:disabled) { background: var(--accent); }
+.btn-add-cart.added { background: var(--success); }
+.btn-add-cart:disabled { background: var(--gray-400); cursor: not-allowed; }
+.btn-wishlist { width: 48px; height: 48px; border: 2px solid var(--gray-200); border-radius: var(--radius-sm); font-size: 1.3rem; display: flex; align-items: center; justify-content: center; transition: border-color var(--transition), color var(--transition); color: var(--gray-400); }
+.btn-wishlist:hover, .btn-wishlist.active { border-color: var(--accent); color: var(--accent); }
+
+.btn-buy-now { display: block; text-align: center; border: 2px solid var(--primary); color: var(--primary); padding: 12px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.95rem; transition: background var(--transition), color var(--transition); }
+.btn-buy-now:hover { background: var(--primary); color: white; }
+
+.detail-features { display: flex; gap: 16px; flex-wrap: wrap; padding-top: 8px; border-top: 1px solid var(--gray-200); }
+.detail-features div { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--gray-600); }
+.detail-features span { font-size: 1.1rem; }
+
+.related-section h2 { font-family: 'Playfair Display', serif; font-size: 1.6rem; margin-bottom: 24px; }
+.related-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+.not-found { padding: 80px 0; text-align: center; }
+.btn-back { display: inline-block; margin-top: 16px; color: var(--accent); font-weight: 600; }
+
+@media (max-width: 900px) {
+  .detail-grid { grid-template-columns: 1fr; gap: 28px; }
+  .detail-image-wrap { max-width: 480px; margin: 0 auto; }
+  .related-grid { grid-template-columns: repeat(2, 1fr); }
+}
